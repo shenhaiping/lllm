@@ -128,11 +128,12 @@ celerybeat.pid
 # SageMath parsed files
 *.sage.py
 
-# ⬇️ Secrets and local env files (never commit credentials; use *.example templates if needed)
+# ⬇️ Local env + per-repo tooling: .env, .env_, .tools (never commit credentials or downloaded runtimes)
 .env
-.env.*
 .env_
+.env.*
 !.env.example
+.tools/
 
 # Next.js
 .next/
@@ -220,6 +221,3 @@ $RECYCLE.BIN/
 
 # ⬇️ DeepAgents ai-api on-disk long-term memory (profile / preferences); do not commit user data
 full-stack-deepagents/ai-api/storage/
-
-# Per-repo portable toolchain (embedded Python + Node zip; run setup-tools.bat at repo root)
-.tools/
